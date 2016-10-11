@@ -18,8 +18,11 @@ A cargo package repository provides access to a concrete package storage. It lis
 
 - Get a specific version of a package
 
-  `repository fetch: packageName version: version`
+    `repository fetch: packageName version: version`
+    
+    It expects strings as package name and version.
+    If the given package name or version do not exist, it fails with a `CGOPackageVersionNotFoundError` exception.
+  
+    Example
 
-  Example
-
-  `repository fetch: 'Grease-Core' version: '1.1.13'`
+    `repository fetch: 'Grease-Core' version: '1.1.13'`
