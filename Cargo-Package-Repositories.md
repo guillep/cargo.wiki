@@ -14,6 +14,10 @@ A cargo package repository provides access to a concrete package storage. It lis
     If the given path does not exist it will create it.
     If the given path is an already existing file it will fail with a `FileExists` exception.
 
+    Directory repositories store versions as follows:
+    - packages are represented as subdirectories of the package directory.
+    - versions are represented as files containing the serialized version information, and stored inside the corresponding package subdirectory.
+ 
 ## Using a Repository
 
 - Get a specific version of a package
