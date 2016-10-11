@@ -1,4 +1,3 @@
-# Cargo Package Repositories
 A cargo package repository provides access to a concrete package storage. It lists the packages and versions it stores and provides some other high level accesses like getting the latest version or the version that satisfies certain criteria. Next sections explain the kind of repositories that Cargo proposes and what are their API.
 
 > Note: This is internal developer's documentation
