@@ -18,7 +18,15 @@ A cargo package repository provides access to a concrete package storage. It lis
     - packages are represented as subdirectories of the package directory.
     - versions are represented as files containing the serialized version information, and stored inside the corresponding package subdirectory.
  
-## Using a Repository
+## Repositories' main API
+
+- Get all versions of a package
+
+    `repository versionsOf: packageName`
+    It expects strings as package name.
+    It returns a list of the version numbers for the specified package inside the repository. 
+    If the given package does not exist in the repository it returns an empty collection.
+
 
 - Get a specific version of a package
 
