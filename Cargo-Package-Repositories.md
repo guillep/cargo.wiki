@@ -5,6 +5,16 @@ A cargo package repository provides access to a concrete package storage. It lis
 
 ## Repository Kinds
 
+- Directory Repository.
+
+This kind of repository is meant to be used as a local repository in the current machine. Useful for caches or testing.
+
+`CGODirectoryPackageRepository newInDirectory: temporaryPath`
+
+It accepts both strings and file references as argument.
+If the given path does not exist it will create it.
+If the given path is an already existing file it will fail with a `FileExists` exception.
+
 ## Using a Repository
 
 - Get a specific version of a package
