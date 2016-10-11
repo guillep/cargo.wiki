@@ -9,7 +9,7 @@ A cargo package repository provides access to a concrete package storage. It lis
 
     This kind of repository is meant to be used as a local repository in the current machine. Useful for caches or testing.
 
-    `CGODirectoryPackageRepository newInDirectory: temporaryPath`
+    `CGODirectoryPackageRepository newInDirectory: path`
 
     It accepts both strings and file references as argument.
     If the given path does not exist it will create it.
