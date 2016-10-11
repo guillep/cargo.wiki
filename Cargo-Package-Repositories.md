@@ -45,4 +45,5 @@ A cargo package repository provides access to a concrete package storage. It lis
     `repository savePackageVersion: aPackageVersion`
 
     It expects a [[package version|package-version]] object as argument.
-    If the version already exists, it will fail with a CGOPackageVersionAlreadyExistsError.
+    If the stored version is a development version (see [[versions and semantic versionning|versions]]) it will be overwritten.
+    Otherwise, if the version already exists and is not a development one, it will fail with a CGOPackageVersionAlreadyExistsError.
