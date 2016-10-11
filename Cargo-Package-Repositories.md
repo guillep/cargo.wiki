@@ -27,3 +27,10 @@ A cargo package repository provides access to a concrete package storage. It lis
     Example
 
     `repository fetch: 'Grease-Core' version: '1.1.13'`
+
+- Save a package version
+
+    `repository savePackageVersion: aPackageVersion`
+
+    It expects a [[package version|package-version]] object as argument.
+    If the version already exists, it will fail with a CGOPackageVersionAlreadyExistsError.
