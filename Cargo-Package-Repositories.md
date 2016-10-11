@@ -21,7 +21,8 @@ A cargo package repository provides access to a concrete package storage. It lis
     `repository fetch: packageName version: version`
     
     It expects strings as package name and version.
-    If the given package name or version do not exist, it fails with a `CGOPackageVersionNotFoundError` exception.
+    If the given package does not exist in the repository it fails with a `CGOPackageVersionNotFoundError` exception.
+    If the given version does not exist in the repository it fails with a `CGOPackageVersionNotFoundError` exception.
   
     Example
 
