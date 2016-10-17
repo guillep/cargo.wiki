@@ -21,7 +21,7 @@ And so on...
 
 Cargo uses internally the class ''SemanticVersion'' to represent a semantic version. Semantic version objects are handy to do comparisons and see if two different versions are compatible or equals.
 
-* Get a SemanticVersion from a version String
+* Get a SemanticVersion from a version String. If the semantic version is not in a correct format, a ''SemanticVersionFormatError'' is thrown.
 
 `SemanticVersion fromString: '2.0'`
 
