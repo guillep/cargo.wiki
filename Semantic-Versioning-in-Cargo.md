@@ -22,14 +22,21 @@ And so on...
 Cargo uses internally the class ''SemanticVersion'' to represent a semantic version. Semantic version objects are handy to do comparisons and see if two different versions are compatible or equals.
 
 * Get a SemanticVersion from a version String
+
 `SemanticVersion fromString: '2.0'`
+
 * Check if two SemanticVersion are equal
+
 `(SemanticVersion fromString: '2.0') = (SemanticVersion fromString: '2.0')`
+
 * Check if a SemanticVersion is bigger (newer) than another
+
 `(SemanticVersion fromString: '2.0') > (SemanticVersion fromString: '1.9.7')`
 
 Cargo by convention identifies development versions with the 'dev' suffix. This is an important distinction because development versions can be **overwritten** in cargo. This means that somebody can release several times the same development version and the second one will replace the first one. This feature is meant for in-midst-of-development releases only.
 
 * Testing if a version is development or not
+
 `(SemanticVersion fromString: '2.0') isDevelopment ==> false`
+
 `(SemanticVersion fromString: '2-dev') isDevelopment ==> true`
