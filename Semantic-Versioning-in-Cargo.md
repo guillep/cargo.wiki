@@ -34,7 +34,7 @@ Cargo uses internally the class ''SemanticVersion'' to represent a semantic vers
 `(SemanticVersion fromString: '2.0') > (SemanticVersion fromString: '1.9.7')`
 
 ### Development Versions
-Cargo by convention identifies development versions with the 'dev' suffix. This is an important distinction because development versions can be **overwritten** in cargo. This means that somebody can release several times the same development version and the second one will replace the first one. This feature is meant for in-midst-of-development releases only.
+Cargo by convention identifies development versions with the 'dev' suffix. This is an important distinction because development versions can be **overwritten** in cargo. This means that somebody can release several times the same version number, even with different code, making the latest one replace the former one. This feature is meant for in-midst-of-development releases only.
 
 * Testing if a version is development or not
 
